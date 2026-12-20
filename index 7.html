@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LucraDelivery: preço de venda no iFood, 99Food e Keeta</title>
+<meta name="description" content="Descubra o preço certo do seu delivery no iFood, 99Food, Keeta e canal próprio, com comissão e taxa de pagamento já no cálculo. Crie sua conta.">
+<meta property="og:title" content="LucraDelivery: preço de venda no iFood, 99Food e Keeta">
+<meta property="og:description" content="Pare de colocar preço no chute. O LucraDelivery calcula quanto cobrar em cada canal para sobrar o lucro que você precisa.">
+<meta property="og:type" content="website">
+<!-- TROCAR: coloque aqui o endereço real do seu site -->
+<meta property="og:url" content="https://SEU-DOMINIO.com.br/">
+<meta name="theme-color" content="#0a3d2a">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<!-- PIXEL DO META (opcional): tire as marcas de comentário e troque SEU_PIXEL_ID
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','SEU_PIXEL_ID');fbq('track','PageView');
+</script>
+-->
+<!-- GOOGLE ANALYTICS GA4 (opcional): tire as marcas de comentário e troque G-XXXXXXXXXX (nos dois lugares)
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+-->
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LucraDelivery","applicationCategory":"BusinessApplication","description":"App que calcula o preço de venda para iFood, 99Food, Keeta e delivery próprio.","url":"https://app.lucradeliveryapp.com.br","offers":[{"@type":"Offer","name":"Plano 30 dias","price":"14.90","priceCurrency":"BRL"},{"@type":"Offer","name":"Plano 1 ano","price":"99.90","priceCurrency":"BRL"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Preciso entender de finanças para usar?","acceptedAnswer":{"@type":"Answer","text":"Não. Você só informa o custo do pedido. As taxas do iFood, 99Food e Keeta já estão no app."}},
+{"@type":"Question","name":"Não sei quanto custa fazer meu pedido. E agora?","acceptedAnswer":{"@type":"Answer","text":"O app tem uma calculadora de custo: você cadastra cada item e ele mostra quanto custa fazer um pedido completo."}},
+{"@type":"Question","name":"Por que não basta somar a comissão ao custo?","acceptedAnswer":{"@type":"Answer","text":"Porque a comissão é cobrada sobre o preço final. Somar a porcentagem ao custo deixa o preço baixo e você perde dinheiro em cada pedido."}},
+{"@type":"Question","name":"Serve para quais canais?","acceptedAnswer":{"@type":"Answer","text":"iFood, 99Food, Keeta e delivery próprio."}},
+{"@type":"Question","name":"Qual a diferença entre os dois planos?","acceptedAnswer":{"@type":"Answer","text":"O acesso é o mesmo. O plano de 30 dias custa R$ 14,90 e o plano de 1 ano custa R$ 99,90."}},
+{"@type":"Question","name":"Como crio minha conta?","acceptedAnswer":{"@type":"Answer","text":"Toque em qualquer botão desta página e você vai direto para a tela de cadastro do app."}}
+]}
+</script>
+
+<style>
+/* ========== VARIÁVEIS: troque as cores aqui ========== */
+:root{
+  --verde-escuro:#0a3d2a;   /* cor principal da marca (fundos escuros) */
+  --verde:#14a44d;          /* cor de destaque (botões) */
+  --verde-claro:#6ee7a0;    /* verde para texto sobre fundo escuro */
+  --verde-fundo:#eaf3ec;    /* fundo suave alternado */
+  --papel:#f6f8f3;          /* fundo geral */
+  --texto:#10201a;          /* cor do texto */
+  --texto-suave:#3d5148;    /* texto secundário (contraste AA) */
+  --alerta:#b3321f;         /* cor para perdas e erros */
+  --fonte:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --raio:14px;              /* cantos padrão */
+  --e1:8px;--e2:16px;--e3:24px;--e4:40px;--e5:72px;  /* escala de espaços */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:var(--fonte);background:var(--papel);color:var(--texto);line-height:1.6;font-size:17px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.1;letter-spacing:-.03em;font-weight:800}
+h1{font-size:clamp(2.2rem,8.5vw,4.4rem)}
+h2{font-size:clamp(1.7rem,5.5vw,2.8rem);margin-bottom:var(--e3);max-width:20ch}
+h3{font-size:1.15rem;letter-spacing:-.01em;margin-bottom:var(--e1)}
+p{max-width:60ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:var(--e5) 0}
+.escuro{background:var(--verde-escuro);color:#fff}
+.escuro p{color:#d3e6da}
+.suave{background:var(--verde-fundo)}
+
+/* ========== BOTÕES ========== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--verde);color:#04170d;font:800 1.05rem var(--fonte);padding:16px 28px;border-radius:var(--raio);text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 6px 0 #0c6b32}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 #0c6b32}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #0c6b32}
+.btn.claro{background:#fff;box-shadow:0 6px 0 var(--verde-claro)}
+.btn.claro:hover{box-shadow:0 8px 0 var(--verde-claro)}
+.btn.vazado{background:transparent;color:var(--texto);box-shadow:inset 0 0 0 2px var(--verde-escuro)}
+
+/* ========== MENU ========== */
+header{position:sticky;top:0;z-index:50;background:rgba(246,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid #d9e4dc}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;text-decoration:none;letter-spacing:-.03em}
+.logo img{width:34px;height:34px;border-radius:8px}
+.nav ul{display:none;list-style:none;gap:28px}
+.nav ul a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--texto-suave)}
+.nav ul a:hover{color:var(--texto)}
+.nav .btn{padding:10px 18px;font-size:.9rem;box-shadow:0 4px 0 #0c6b32}
+
+/* ========== HERO ========== */
+.hero{padding-top:var(--e4);overflow:hidden}
+.hero .wrap{display:grid;gap:var(--e4)}
+.hero p.sub{font-size:1.15rem;color:var(--texto-suave);margin:var(--e3) 0}
+.hero .notas{margin-top:var(--e2);font-size:.9rem;color:var(--texto-suave)}
+
+/* etiqueta de preço feita em CSS: calculadora ao vivo */
+.etiqueta{position:relative;background:#fff;border-radius:var(--raio);padding:var(--e3);box-shadow:0 2px 0 #cfdcd2,0 24px 40px -24px rgba(10,61,42,.45);transform:rotate(-1.5deg);max-width:420px;border-top:10px solid var(--verde-escuro)}
+.etiqueta::before{content:"";position:absolute;top:-30px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--papel);box-shadow:inset 0 0 0 3px var(--verde-escuro)}
+.etiqueta .tag{font-size:.8rem;color:var(--texto-suave);margin-bottom:var(--e2)}
+.campo{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:2px dashed #cfdcd2;padding:10px 0}
+.campo label{font-weight:500;font-size:.95rem}
+.campo input{width:110px;font:800 1.15rem var(--fonte);text-align:right;border:2px solid #cfdcd2;border-radius:10px;padding:8px 10px;color:var(--texto);background:var(--papel)}
+.linha{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0}
+.linha span{font-size:.92rem;color:var(--texto-suave)}
+.linha b{font-size:1.3rem}
+.linha.ruim b{color:var(--alerta);text-decoration:line-through;text-decoration-thickness:2px}
+.linha.certo{background:var(--verde-escuro);color:#fff;margin:var(--e1) calc(var(--e3)*-1) 0;padding:16px var(--e3);border-radius:0 0 var(--raio) var(--raio)}
+.linha.certo span{color:#d3e6da}
+.linha.certo b{font-size:2rem;color:var(--verde-claro)}
+.perda{font-size:.9rem;color:var(--alerta);font-weight:700;min-height:1.4em}
+.fino{font-size:.78rem;color:var(--texto-suave);margin-top:var(--e2)}
+
+.premissa{font-size:.85rem;color:var(--texto-suave);padding:10px 0}
+.res{padding:14px 16px;border-radius:12px;margin-top:10px}
+.res .rot{font-size:.9rem;font-weight:700;margin-bottom:2px}
+.res b{display:block;font-size:2rem;letter-spacing:-.03em;line-height:1.1}
+.res p:last-child{font-size:.92rem;margin-top:4px}
+.res.ruim{background:#fbe9e5;color:#6e1d10}
+.res.ruim b{color:var(--alerta)}
+.res.certo{background:var(--verde-escuro);color:#fff}
+.res.certo b{color:var(--verde-claro)}
+.res.certo p{color:#d3e6da}
+
+/* ========== DORES ========== */
+.dores{display:grid;gap:var(--e3);margin-top:var(--e4)}
+.dor{border-left:4px solid var(--verde);padding-left:var(--e3)}
+.dor h3{color:#fff}
+.conta{margin-top:var(--e4);background:rgba(255,255,255,.07);border-radius:var(--raio);padding:var(--e3);font-size:1.05rem}
+.conta b{color:var(--verde-claro)}
+
+/* ========== BENEFÍCIOS / PASSOS / DIFERENCIAIS ========== */
+.grade{display:grid;gap:var(--e3)}
+.item{background:#fff;border-radius:var(--raio);padding:var(--e3);border:1px solid #d3e0d6}
+.item svg{width:34px;height:34px;margin-bottom:var(--e2);stroke:var(--verde-escuro);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.item p{color:var(--texto-suave);font-size:.98rem}
+.canais{display:flex;flex-wrap:wrap;gap:10px;margin-top:var(--e2)}
+.canais span{background:var(--verde-escuro);color:#fff;border-radius:999px;padding:8px 18px;font-weight:700;font-size:.95rem}
+.passos{counter-reset:p;display:grid;gap:var(--e3);list-style:none}
+.passos li{counter-increment:p;display:grid;grid-template-columns:56px 1fr;gap:var(--e2);align-items:start}
+.passos li::before{content:counter(p);width:56px;height:56px;border-radius:50%;background:var(--verde);color:#04170d;font-weight:800;font-size:1.5rem;display:grid;place-items:center}
+.passos p{color:var(--texto-suave)}
+.dif{display:grid;gap:var(--e3)}
+.dif div{padding-top:var(--e2);border-top:3px solid var(--verde-escuro)}
+.dif p{color:var(--texto-suave)}
+
+/* ========== OFERTA ========== */
+.planos{display:grid;gap:var(--e3);margin-top:var(--e3)}
+.plano{background:#fff;color:var(--texto);border-radius:var(--raio);padding:var(--e4) var(--e3);display:flex;flex-direction:column;gap:var(--e2)}
+.plano.destaque{border:4px solid var(--verde);position:relative}
+.plano.destaque::after{content:"Melhor custo";position:absolute;top:-16px;right:20px;background:var(--verde);color:#04170d;font-weight:800;font-size:.85rem;padding:4px 14px;border-radius:999px}
+.plano .preco{font-size:3rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.plano .preco small{font-size:1rem;font-weight:500;letter-spacing:0;color:var(--texto-suave)}
+.plano p{color:var(--texto-suave);font-size:.95rem}
+.plano ul{list-style:none;display:grid;gap:8px;font-size:.98rem}
+.plano li::before{content:"✓ ";color:var(--verde);font-weight:800}
+.aviso{margin-top:var(--e3);font-size:.95rem;color:#d3e6da}
+
+/* ========== FAQ ========== */
+.faq{max-width:760px}
+details{border-bottom:2px solid #cfdcd2;padding:var(--e2) 0}
+summary{font-weight:700;font-size:1.08rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.6rem;line-height:1;color:var(--verde-escuro);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:var(--e1);color:var(--texto-suave)}
+
+/* ========== CHAMADA FINAL / RODAPÉ ========== */
+.final{text-align:left}
+.final h2{max-width:16ch;color:#fff}
+.final p{margin-bottom:var(--e3);font-size:1.1rem}
+footer{background:#06281b;color:#b9d2c3;padding:var(--e4) 0 120px;font-size:.92rem}
+footer a{color:var(--verde-claro)}
+
+/* ========== BARRA FIXA (celular) E WHATSAPP ========== */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(10,61,42,.18);transform:translateY(110%);transition:transform .3s}
+.barra.on{transform:none}
+.barra .btn{width:100%;padding:14px}
+.zap{position:fixed;right:16px;bottom:90px;z-index:70;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.28);transition:transform .2s}
+.zap:hover{transform:scale(1.08)}
+.zap svg{width:32px;height:32px;fill:#fff}
+
+/* ========== ANIMAÇÃO SUAVE ========== */
+.rev{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.rev.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.rev{opacity:1;transform:none}}
+
+/* ========== TABLET E COMPUTADOR ========== */
+@media (min-width:820px){
+  body{font-size:18px}
+  .nav ul{display:flex}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center}
+  .dores,.dif{grid-template-columns:repeat(3,1fr)}
+  .grade{grid-template-columns:repeat(2,1fr)}
+  .passos{grid-template-columns:repeat(3,1fr)}
+  .passos li{grid-template-columns:1fr}
+  .planos{grid-template-columns:1fr 1fr}
+  .barra{display:none}
+  .zap{bottom:24px}
+  footer{padding-bottom:var(--e4)}
+}
+</style>
+</head>
+<body>
+
+<!-- ========== MENU DO TOPO ========== -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#topo" aria-label="LucraDelivery"><img src="data:image/png;base64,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" alt="" width="34" height="34">LucraDelivery</a>
+    <ul>
+      <li><a href="#dores">O problema</a></li>
+      <li><a href="#como">Como funciona</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+    </ul>
+    <a class="btn" href="#" data-cta="topo">Criar minha conta</a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- ========== 1. HERO ========== -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Descubra o preço certo do seu delivery e pare de pagar para vender</h1>
+      <p class="sub">O LucraDelivery calcula quanto você deve cobrar no iFood, 99Food, Keeta e no delivery próprio. As taxas de cada canal já estão dentro do app: você só informa o custo do pedido.</p>
+      <a class="btn" href="#" data-cta="hero">Quero calcular meu preço</a>
+      <p class="notas">Planos a partir de R$ 14,90 por 30 dias.</p>
+    </div>
+
+    <!-- Exemplo simples (feito só com código) -->
+    <div class="etiqueta rev" aria-label="Exemplo prático">
+      <p class="tag">Veja na prática por que o preço no chute faz você perder</p>
+      <div class="campo"><label for="custo">Quanto custa fazer o pedido (R$)</label><input id="custo" type="number" inputmode="decimal" min="1" step="0.01" value="20"></div>
+      <div class="campo"><label for="lucro">Quanto você quer ganhar (R$)</label><input id="lucro" type="number" inputmode="decimal" min="0" step="0.01" value="10"></div>
+      <p class="premissa">Neste exemplo, o aplicativo fica com 30% do preço de venda.</p>
+      <div class="res ruim"><p class="rot">No chute: <span id="chuteConta"></span></p><b id="chute">R$ 39,00</b><p id="chuteTxt" aria-live="polite"></p></div>
+      <div class="res certo"><p class="rot">Com o LucraDelivery</p><b id="certo">R$ 42,86</b><p id="certoTxt"></p></div>
+      <p class="fino">É só um exemplo. No app, você informa só o custo e as taxas reais de cada canal já estão lá.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 3. DORES ========== -->
+<section id="dores" class="escuro">
+  <div class="wrap">
+    <h2>Você vende bastante e o dinheiro não sobra?</h2>
+    <p>Muita gente descobre o problema só no fim do mês. O preço foi pensado no custo do prato, mas os canais cobram em cima do que o cliente paga.</p>
+    <div class="dores">
+      <div class="dor rev"><h3>A comissão é sobre o preço final</h3><p>Ela não é cobrada sobre o custo. Quanto mais caro o prato, maior o valor que fica com o aplicativo.</p></div>
+      <div class="dor rev"><h3>A taxa de pagamento online come mais um pedaço</h3><p>É uma segunda cobrança, separada da comissão. Quem esquece dela vende no prejuízo sem perceber.</p></div>
+      <div class="dor rev"><h3>Preço no chute vira prejuízo</h3><p>Somar uma porcentagem ao custo parece certo, mas deixa o preço baixo. E o erro se repete em cada pedido.</p></div>
+    </div>
+    <div class="conta rev">Pedido que custa R$ 20 e você quer ganhar R$ 10? Com taxas de 30%, cobrar R$ 39,00 deixa só <b>R$ 27,30</b> com você, e o lucro cai para R$ 7,30. O preço certo seria <b>R$ 42,86</b>.</div>
+  </div>
+</section>
+
+<!-- ========== 4. SOLUÇÃO + 5. BENEFÍCIOS ========== -->
+<section id="solucao">
+  <div class="wrap">
+    <h2>Informe o custo do pedido. O LucraDelivery diz quanto cobrar.</h2>
+    <p>Um app para calcular o preço de venda em cada canal. As taxas de cada plataforma já vêm prontas, você não digita nenhuma.</p>
+    <div class="canais" aria-label="Canais atendidos"><span>iFood</span><span>99Food</span><span>Keeta</span><span>Delivery próprio</span></div>
+    <div class="grade" style="margin-top:var(--e4)">
+      <div class="item rev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h3M8 16h3M14 12h2M14 16h2"/></svg><h3>Preço certo por canal</h3><p>Cada plataforma cobra de um jeito. Você vê um preço para cada uma, sem misturar.</p></div>
+      <div class="item rev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M16 7.5C16 6 14.2 5 12 5S8 6 8 7.5 9.8 10 12 10.5s4 1.5 4 3S14.2 17 12 17s-4-1-4-2.5"/></svg><h3>As taxas já estão no app</h3><p>Comissão e taxa de pagamento online já vêm prontas. Você só informa o custo do pedido.</p></div>
+      <div class="item rev"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg><h3>Calculadora de custo do pedido</h3><p>Não sabe quanto custa seu pedido? Cadastre cada item e o app mostra quanto custa fazer um pedido completo.</p></div>
+      <div class="item rev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><h3>Lucro protegido, direto no celular</h3><p>Você sabe quanto vai sobrar antes de publicar o preço no cardápio, sem planilha.</p></div>
+    </div>
+    <p style="margin-top:var(--e4)"><a class="btn" href="#" data-cta="solucao">Criar minha conta no LucraDelivery</a></p>
+  </div>
+</section>
+
+<!-- ========== 6. COMO FUNCIONA ========== -->
+<section id="como" class="suave">
+  <div class="wrap">
+    <h2>Do cadastro ao preço certo em 3 passos</h2>
+    <ol class="passos">
+      <li><div><h3>Crie sua conta</h3><p>Toque no botão e faça seu cadastro no app.</p></div></li>
+      <li><div><h3>Informe o custo do pedido</h3><p>Não sabe? Use a calculadora do app: cadastre os itens e veja quanto custa fazer o pedido.</p></div></li>
+      <li><div><h3>Veja o preço de venda</h3><p>O LucraDelivery mostra quanto cobrar no iFood, 99Food, Keeta e no delivery próprio.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========== 7. DIFERENCIAIS ========== -->
+<section id="difer">
+  <div class="wrap">
+    <h2>Por que usar o LucraDelivery e não a calculadora do celular</h2>
+    <div class="dif">
+      <div class="rev"><h3>Feito só para delivery</h3><p>As taxas do iFood, 99Food e Keeta já estão no app. Você não precisa procurar nem digitar.</p></div>
+      <div class="rev"><h3>Descobre até o custo</h3><p>Sem termo de contador. Se você não sabe o custo do pedido, a calculadora de itens descobre para você.</p></div>
+      <div class="rev"><h3>Preço baixo e direto</h3><p>R$ 14,90 por 30 dias. Um prato vendido abaixo do preço certo já custa mais que isso.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 9. OFERTA ========== -->
+<section id="planos" class="escuro">
+  <div class="wrap">
+    <h2>Escolha seu plano</h2>
+    <p>O acesso ao app é o mesmo nos dois planos. O que muda é o tempo e o valor.</p>
+    <div class="planos">
+      <div class="plano rev">
+        <h3>30 dias</h3>
+        <div class="preco">R$ 14,90 <small>por 30 dias</small></div>
+        <ul><li>Acesso completo ao app por 30 dias</li><li>iFood, 99Food, Keeta e delivery próprio</li></ul>
+        <p>Bom para testar com calma no seu cardápio.</p>
+        <a class="btn vazado" href="#" data-cta="plano30">Criar conta e começar</a>
+      </div>
+      <div class="plano destaque rev">
+        <h3>1 ano</h3>
+        <div class="preco">R$ 99,90 <small>por 1 ano</small></div>
+        <ul><li>Acesso completo ao app por 1 ano</li><li>Equivale a R$ 8,33 por mês</li></ul>
+        <p>12 períodos de 30 dias custariam R$ 178,80. No plano anual você paga R$ 78,90 a menos.</p>
+        <a class="btn" href="#" data-cta="plano365">Quero o plano de 1 ano</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 10. FAQ ========== -->
+<section id="duvidas">
+  <div class="wrap">
+    <h2>Dúvidas comuns</h2>
+    <div class="faq">
+      <details><summary>Preciso entender de finanças para usar?</summary><p>Não. Você só informa o custo do pedido. As taxas do iFood, 99Food e Keeta já estão no app.</p></details>
+      <details><summary>Não sei quanto custa fazer meu pedido. E agora?</summary><p>O app tem uma calculadora de custo. Você cadastra cada item e ele mostra quanto custa fazer um pedido completo.</p></details>
+      <details><summary>Por que não basta somar a comissão ao custo?</summary><p>Porque a comissão incide sobre o preço final. Se você soma 30% ao custo, o aplicativo desconta 30% de um valor maior e sobra menos do que você planejou. O LucraDelivery faz a conta pelo lado certo.</p></details>
+      <details><summary>Serve para quais canais?</summary><p>iFood, 99Food, Keeta e delivery próprio.</p></details>
+      <details><summary>Qual a diferença entre os dois planos?</summary><p>O acesso é o mesmo. O plano de 30 dias custa R$ 14,90 e o de 1 ano custa R$ 99,90.</p></details>
+      <details><summary>Como eu crio minha conta?</summary><p>Toque em qualquer botão desta página. Você vai direto para o cadastro no app.</p></details>
+      <details><summary>Tenho outra dúvida antes de assinar.</summary><p>Chame no WhatsApp pelo botão verde no canto da tela.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 11. CHAMADA FINAL ========== -->
+<section class="escuro final">
+  <div class="wrap">
+    <h2>Seu próximo pedido já pode sair com o preço certo</h2>
+    <p>Crie sua conta e calcule o preço de venda do seu primeiro prato agora.</p>
+    <a class="btn claro" href="#" data-cta="final">Criar minha conta no LucraDelivery</a>
+  </div>
+</section>
+</main>
+
+<!-- ========== 12. RODAPÉ ========== -->
+<footer>
+  <div class="wrap">
+    <p><b>LucraDelivery</b> · Calculadora de preço de venda para delivery</p>
+    <p>Contato: <a href="#" data-zap="Olá! Tenho uma dúvida sobre o LucraDelivery.">WhatsApp (11) 93934-2495</a></p>
+    <p>© <span id="ano"></span> LucraDelivery. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- Barra fixa do celular (aparece depois de rolar) -->
+<div class="barra" id="barra"><a class="btn" href="#" data-cta="barra">Criar minha conta no LucraDelivery</a></div>
+
+<!-- Botão flutuante de WhatsApp -->
+<a class="zap" href="#" data-zap="Olá! Quero saber mais sobre o LucraDelivery." aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+/* ============================================================
+   CONFIGURAÇÕES (é aqui que você troca as coisas)
+   ============================================================ */
+// 1) Número do WhatsApp: só números, com 55 (Brasil) + DDD + número.
+//    Para trocar, mude os números entre aspas abaixo.
+var WHATSAPP = "5511939342495";
+// 2) Link do app, para onde vão os botões de criar conta.
+var LINK_APP = "https://app.lucradeliveryapp.com.br";
+
+/* ============================================================
+   Rastreamento (só funciona se o Pixel ou o GA4 estiverem ativos)
+   ============================================================ */
+function registrar(origem, tipo){
+  try{
+    if(window.fbq) fbq('track', tipo === 'zap' ? 'Contact' : 'Lead', {origem: origem});
+    if(window.gtag) gtag('event', 'generate_lead', {origem: origem});
+  }catch(e){}
+}
+
+/* Botões de criar conta */
+document.querySelectorAll('[data-cta]').forEach(function(b){
+  b.setAttribute('href', LINK_APP);
+  b.setAttribute('rel', 'noopener');
+  b.addEventListener('click', function(){ registrar(b.dataset.cta, 'cta'); });
+});
+
+/* Botões de WhatsApp com mensagem pronta */
+document.querySelectorAll('[data-zap]').forEach(function(b){
+  b.setAttribute('href', 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(b.dataset.zap));
+  b.setAttribute('target', '_blank');
+  b.setAttribute('rel', 'noopener');
+  b.addEventListener('click', function(){ registrar('whatsapp', 'zap'); });
+});
+
+/* Exemplo do topo: custo + lucro, com taxa fixa de 30% só para ilustrar */
+var TAXA = 0.30;
+var custo = document.getElementById('custo'), lucro = document.getElementById('lucro');
+function brl(n){ return 'R$ ' + n.toFixed(2).replace('.', ','); }
+function calcular(){
+  var c = parseFloat(custo.value), l = parseFloat(lucro.value);
+  if(!(c > 0) || isNaN(l) || l < 0){
+    document.getElementById('chute').textContent = '--';
+    document.getElementById('certo').textContent = '--';
+    document.getElementById('chuteConta').textContent = '';
+    document.getElementById('chuteTxt').textContent = 'Preencha os dois valores.';
+    document.getElementById('certoTxt').textContent = '';
+    return;
+  }
+  var alvo = c + l;
+  var chute = alvo * (1 + TAXA);
+  var certo = alvo / (1 - TAXA);
+  var lucroChute = chute * (1 - TAXA) - c;
+  document.getElementById('chuteConta').textContent = brl(alvo) + ' + 30%';
+  document.getElementById('chute').textContent = brl(chute);
+  document.getElementById('certo').textContent = brl(certo);
+  document.getElementById('chuteTxt').textContent = lucroChute >= 0
+    ? 'Depois das taxas, seu lucro cai para ' + brl(lucroChute) + ' em vez de ' + brl(l) + '.'
+    : 'Depois das taxas, você perde ' + brl(-lucroChute) + ' em cada pedido.';
+  document.getElementById('certoTxt').textContent = 'Depois das taxas, o lucro é de ' + brl(l) + ', como você queria.';
+}
+custo.addEventListener('input', calcular);
+lucro.addEventListener('input', calcular);
+calcular();
+
+/* Barra fixa do celular: aparece depois que a pessoa rola */
+var barra = document.getElementById('barra');
+window.addEventListener('scroll', function(){
+  barra.classList.toggle('on', window.scrollY > 500);
+}, {passive: true});
+
+/* Ano do rodapé (atualiza sozinho) */
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+/* Aparecer suavemente ao rolar */
+if('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } });
+  }, {threshold: .15});
+  document.querySelectorAll('.rev').forEach(function(el){ io.observe(el); });
+}else{
+  document.querySelectorAll('.rev').forEach(function(el){ el.classList.add('vis'); });
+}
+</script>
+</body>
+</html>
