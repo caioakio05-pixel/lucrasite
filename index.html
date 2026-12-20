@@ -396,6 +396,9 @@ function registrar(origem, tipo){
   }catch(e){}
 }
 
+/* Visualização de conteúdo: avisa o Meta que alguém viu a página */
+try{ if(window.fbq) fbq('track', 'ViewContent', {content_name: 'Landing LucraDelivery'}); }catch(e){}
+
 /* Botões de criar conta */
 document.querySelectorAll('[data-cta]').forEach(function(b){
   b.setAttribute('href', LINK_APP);
